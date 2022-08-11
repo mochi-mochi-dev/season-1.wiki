@@ -1,4 +1,9 @@
 # 今週の宿題
 
-* FigJamにアイディアを書き出したり、コメントしたりしよう！
-* [Season1-FigJam](https://www.figma.com/file/w6H9guQyjetv9NRC37VIgb/Season-1?node-id=0%3A1)
+* https://github.com/cr3atorsstudio/season-1/wiki/2022-08-11 できめた役割ごとにchannelを作成しよう
+* 次回のミーティングは録画しよう 📹 
+* 出てきたプロジェクトを研究しよう
+  * https://logbook.matters.news/
+  * https://mirror.xyz/
+  * https://www.bueno.art/blog
+  * https://twitter.com/BONSAINFTCLUB
