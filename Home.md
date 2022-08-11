@@ -7,3 +7,4 @@
   * https://mirror.xyz/
   * https://www.bueno.art/blog
   * https://twitter.com/BONSAINFTCLUB
+  * https://nouns.wtf/
