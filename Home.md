@@ -4,9 +4,9 @@
 
 |役割|メンバー|チャンネル|
 |:-:|:-:|:-:|
-|しりとり SmartContract書く人|gura / eri|
+|しりとり SmartContract書く人|gura / eri / eiko|
 |Generative Art を生成するプログラム作る|riho / engura / risa|https://discord.com/channels/979102880587980810/1007653331273003069|
-|仕様つめる人 PM|eri / gura / risa|https://discord.com/channels/979102880587980810/1007421376623296632|
+|仕様つめる人 PM|eri / gura / risa / eiko|https://discord.com/channels/979102880587980810/1007421376623296632|
 |マーケティング |manami / riho|
 
 * 次回のミーティングは録画しよう 📹 
