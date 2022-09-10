@@ -36,7 +36,7 @@ Logbookは、ブロックチェーン上に自分の考えや気持ち、スト�
 * 辞書ライブラリーの実装（日本語の単語の判定）
 
 [テックスタック]
-React, Tailwind, Solidity, Kuromoji, sharp, netlify,
+React, Tailwind, Solidity, Kuromoji, sharp, netlify, p5.js
 
 ## 定例MTG
 毎週木曜日21−22時 @ season1のdiscordボイスチャット
